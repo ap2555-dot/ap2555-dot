@@ -8,6 +8,9 @@ Before Cornell, Guardant Health went from being my client to being my employer. 
 
 ### Independent AI research
 
+- [Eight tickets and a different answer](https://ap2555-dot.github.io/eight-tickets.html) · A bike-share example showing how the mix of channels can change an AI summary.
+- [How a real quote can back a bad answer](https://ap2555-dot.github.io/quote-found.html) · A Python citation checker, a fictional five-star café review and the gap between matching text and verifying a claim.
+
 [Review Evidence Lab](https://github.com/ap2555-dot/review-evidence-lab) is my Python sandbox for testing sampling and citation checks. The examples use fictional café reviews. [Try the interactive demo](https://ap2555-dot.github.io/#sampling) or [read the quote example](https://ap2555-dot.github.io/#quotes).
 
 ### Other projects
